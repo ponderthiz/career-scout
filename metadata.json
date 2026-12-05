@@ -1,0 +1,6 @@
+{
+  "name": "Elite Job Search",
+  "description": "A high-end job search engine for leadership roles in Architecture and Engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
